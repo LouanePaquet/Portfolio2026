@@ -12,16 +12,3 @@
     io.observe(el);
   });
 })();
-
-// Page d'entrée : on ouvre l'enveloppe au clic
-(function () {
-  var intro = document.getElementById('intro');
-  var env = document.getElementById('open-envelope');
-  if (!intro || !env) return;
-  function open() {
-    intro.classList.add('open');
-    document.body.classList.remove('locked');
-    setTimeout(function () { intro.remove(); }, 1800);
-  }
-  env.addEventListener('click', open);
-})();

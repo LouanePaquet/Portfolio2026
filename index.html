@@ -10,7 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;1,6..96,400;1,6..96,500&family=Montserrat:wght@600;700&family=Sofia+Sans+Condensed:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-<body class="locked">
+<body>
   <!-- ============================================================
        COMMENT MODIFIER CE SITE
        - Chaque texte existe en deux versions :
@@ -31,26 +31,6 @@
     <symbol id="f-badge" viewBox="0 0 100 100"><path fill="currentColor" d="M50 2l8 14 15-7 2 16 16 1-6 15 14 9-13 10 9 13-16 4 2 16-16-3-6 15-11-12-11 12-6-15-16 3 2-16-16-4 9-13-13-10 14-9-6-15 16-1 2-16 15 7z"/></symbol>
     <symbol id="f-burst" viewBox="0 0 100 100"><g stroke="currentColor" stroke-width="1.6"><path d="M50 4V96M4 50H96M17 17L83 83M83 17L17 83M27 7L73 93M73 7L27 93M7 27L93 73M93 27L7 73M38 5L62 95M62 5L38 95M5 38L95 62M5 62L95 38"/></g><circle cx="50" cy="50" r="6" fill="currentColor"/></symbol>
   </svg>
-
-  <!-- ================= PAGE D'ENTRÉE : l'enveloppe =================
-       Le visiteur clique sur l'enveloppe pour ouvrir le portfolio. -->
-  <div id="intro" class="intro" role="dialog" aria-label="Bienvenue">
-    <button class="intro-lang" type="button" onclick="document.getElementById('lang-toggle').click()">FR · EN</button>
-    <p class="intro-hello script"><span lang="fr">Vous avez du courrier !</span><span lang="en">You've got mail!</span></p>
-    <button class="envelope" id="open-envelope" type="button" aria-label="Ouvrir le portfolio / Open the portfolio">
-      <span class="env-back"></span>
-      <span class="letter">
-        <span class="letter-small"><span lang="fr">le portfolio de</span><span lang="en">the portfolio of</span></span>
-        <span class="letter-name">Louane Paquet</span>
-        <span class="letter-line"></span><span class="letter-line short"></span>
-      </span>
-      <span class="env-front"></span>
-      <span class="env-flap"></span>
-      <span class="seal"><svg><use href="#f-daisy"/></svg></span>
-      <span class="stamp"><svg><use href="#f-star"/></svg><small>2027</small></span>
-    </button>
-    <p class="intro-hint"><span lang="fr">cliquez sur le cachet pour ouvrir</span><span lang="en">click the seal to open</span></p>
-  </div>
 
   <!-- Menu flottant -->
   <header class="nav">
