@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=10">
+  <link rel="stylesheet" href="style.css?v=11">
 </head>
 <body>
   <!-- ============================================================
@@ -46,8 +46,14 @@
     <!-- ========== 1. OUVERTURE : le nom rétrécit et la photo monte ========== -->
     <section class="hero" data-track>
       <div class="sticky">
-        <p class="eyebrow"><span lang="fr">Chargée de communication</span><span lang="en">Communications officer</span></p>
+        <p class="eyebrow"><span lang="fr">Communication</span><span lang="en">Communications</span></p>
         <h1 class="hero-title">Louane<br>Paquet<span class="dot">.</span></h1>
+        <ul class="hero-facts">
+          <li class="f-dispo"><span lang="fr">Disponible dès octobre 2027</span><span lang="en">Available from October 2027</span></li>
+          <li style="--c: var(--pink)"><span lang="fr">Grade de Master · Audencia</span><span lang="en">Master's level · Audencia</span></li>
+          <li style="--c: var(--blue)"><span lang="fr">Basée à Nantes</span><span lang="en">Based in Nantes</span></li>
+          <li style="--c: var(--pistachio)"><span lang="fr">Ouverte à l'international</span><span lang="en">Open to working abroad</span></li>
+        </ul>
         <div class="hero-photo"><span lang="fr">[ta photo]</span><span lang="en">[your photo]</span></div>
         <p class="scroll-cue"><span lang="fr">Faites défiler</span><span lang="en">Scroll</span> ↓</p>
       </div>
@@ -61,16 +67,8 @@
       </div>
     </section>
 
-    <!-- ========== 3. BONJOUR : la photo s'ouvre en plein écran ========== -->
-    <section class="trio" id="moi" data-track>
-      <div class="sticky">
-        <p class="trio-word t1"><span lang="fr">Raconter.</span><span lang="en">Tell.</span></p>
-        <p class="trio-word t2"><span lang="fr">Rassembler.</span><span lang="en">Gather.</span></p>
-        <p class="trio-word t3"><span lang="fr">Donner envie.</span><span lang="en">Inspire.</span></p>
-      </div>
-    </section>
-
-    <section class="about">
+    <!-- ========== 3. QUI JE SUIS ========== -->
+    <section class="about" id="moi">
       <div class="about-grid">
         <p class="big-lead reveal"><span lang="fr">Je suis Louane, <b>chargée de communication interne junior</b> à La Poste et étudiante à Audencia SciencesCom, à Nantes.</span><span lang="en">I'm Louane, <b>junior internal communications officer</b> at La Poste and student at Audencia SciencesCom, in Nantes, France.</span></p>
         <div class="reveal">
@@ -87,6 +85,16 @@
         <li class="reveal" style="--c:var(--blue)"><span lang="fr">Français · anglais</span><span lang="en">French · English</span></li>
       </ul>
     </section>
+
+    <!-- ========== 4. TROIS MOTS : arrivent un par un ========== -->
+    <section class="trio" data-track>
+      <div class="sticky">
+        <p class="trio-word t1"><span lang="fr">Raconter.</span><span lang="en">Tell.</span></p>
+        <p class="trio-word t2"><span lang="fr">Rassembler.</span><span lang="en">Gather.</span></p>
+        <p class="trio-word t3"><span lang="fr">Donner envie.</span><span lang="en">Inspire.</span></p>
+      </div>
+    </section>
+
 
     <!-- ========== 4. PROJETS : défilement horizontal pendant qu'on descend ==========
          Pour ajouter un projet : copie un <article class="card"> entier. -->
@@ -140,7 +148,7 @@
       </div>
     </section>
 
-    <!-- ========== 6. DISPONIBILITÉ : le grand texte grossit ========== -->
+    <!-- ========== 6. FORMATIONS : les cartes arrivent une par une ========== -->
     <section class="edu" id="formations" data-track>
       <div class="sticky edu-in">
       <h2><span lang="fr">Formations.</span><span lang="en">Education.</span></h2>
@@ -210,6 +218,6 @@
       btn.addEventListener('click', function () { set(root.lang === 'fr' ? 'en' : 'fr'); });
     })();
   </script>
-  <script src="anim.js?v=10"></script>
+  <script src="anim.js?v=11"></script>
 </body>
 </html>
