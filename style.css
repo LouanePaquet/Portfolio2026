@@ -71,16 +71,13 @@ b { font-weight: 800; }
 .words .w.on { opacity: 1; }
 .words .w.hl.on { color: var(--pink); }
 
-/* ---------- 3. Rubans ---------- */
-.ribbons { height: 200vh; background: var(--cream); }
-.ribbons .sticky { display: grid; place-items: center; }
-.ribbon { position: absolute; left: -10vw; width: 120vw; padding: 1.4rem 0; overflow: hidden; white-space: nowrap; font-weight: 900; font-size: clamp(1.6rem, 4vw, 3.2rem); }
-.ribbon i { font-style: normal; margin: 0 .6em; color: var(--orange); }
-.ribbon-row { display: inline-block; }
-.r1 { background: var(--pink); color: var(--burgundy); rotate: -6deg; }
-.r1 .ribbon-row { transform: translateX(calc(var(--p) * -60%)); }
-.r2 { background: var(--blue); color: var(--burgundy); rotate: 5deg; }
-.r2 .ribbon-row { transform: translateX(calc(-60% + var(--p) * 60%)); }
+/* ---------- 3. Trois mots ---------- */
+.trio { height: 260vh; background: var(--cream); }
+.trio .sticky { display: flex; flex-direction: column; justify-content: center; gap: 2vh; padding: 0 max(24px, calc((100% - 1100px) / 2)); }
+.trio-word { margin: 0; font-weight: 900; font-size: clamp(3rem, 11vw, 9.5rem); line-height: 1; letter-spacing: -.04em; width: fit-content; padding: .05em .25em .12em; border-radius: .2em; }
+.t1 { background: var(--pink); color: var(--burgundy); transform: translateX(calc((1 - min(1, var(--p) * 4)) * -110vw)); }
+.t2 { background: var(--orange); color: var(--cream); align-self: center; transform: translateX(calc((1 - min(1, max(0, var(--p) * 4 - 1))) * 110vw)); }
+.t3 { background: var(--blue); color: var(--burgundy); align-self: flex-end; transform: translateX(calc((1 - min(1, max(0, var(--p) * 4 - 2))) * -110vw)); }
 
 .about { padding: 18vh max(24px, calc((100% - 1100px) / 2)) 14vh; background: var(--cream); }
 .about-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: clamp(24px, 6vw, 90px); align-items: start; }
