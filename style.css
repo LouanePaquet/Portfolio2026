@@ -1,14 +1,22 @@
 /* ============ COULEURS : change-les ici ============ */
 :root {
-  --night: #0f1640;      /* bleu nuit (fond du haut) */
-  --bg: #fbf7f0;         /* crème (fond du reste) */
+  /* Palette de Louane */
+  --peony: #fad2e1;
+  --burgundy: #770523;
+  --pistachio: #d0d996;
+  --fuchsia: #d81a67;
+  --orange: #dd4e28;
+  --cream: #f9f7ea;
+
+  --night: var(--burgundy);   /* fond du haut */
+  --bg: var(--cream);
   --surface: #ffffff;
-  --ink: #0f1640;
-  --muted: #5a6080;
-  --coral: #ff6b4a;      /* couleur principale d'accent */
-  --sun: #ffc93c;        /* jaune */
-  --sea: #2ec4b6;        /* turquoise */
-  --line: #ece4d6;
+  --ink: var(--burgundy);
+  --muted: #8a3b52;
+  --coral: var(--fuchsia);    /* accent principal (boutons) */
+  --sun: var(--pistachio);
+  --sea: var(--orange);
+  --line: #efe6d6;
   --maxw: 1100px;
 }
 
@@ -148,3 +156,53 @@ footer p { margin: 0; }
   .track { font-size: 1.1rem; }
 }
 @media (max-width: 480px) { .top nav a[href="#parcours"] { display: none; } }
+
+/* ============ Palette de Louane : réglages par section ============ */
+h1, h2, h3, .logo, .lead, .track { font-family: 'Syne', 'Space Grotesk', sans-serif; font-weight: 800; letter-spacing: -.01em; }
+.blobs span:nth-child(1) { background: var(--fuchsia); }
+.blobs span:nth-child(2) { background: var(--orange); }
+.blobs span:nth-child(3) { background: var(--peony); opacity: .3; }
+.hero { color: var(--peony); }
+.eyebrow { color: var(--pistachio); }
+.rotate { color: var(--pistachio); }
+.hero h1 .line:first-child { color: var(--peony); }
+.hero h1 .outline { -webkit-text-stroke-color: var(--peony); }
+.dispo { color: var(--peony); }
+.pulse { background: var(--pistachio); box-shadow: 0 0 0 0 rgba(208,217,150,.7); }
+@keyframes pulse { to { box-shadow: 0 0 0 14px rgba(208,217,150,0); } }
+.top.scrolled { background: rgba(249,247,234,.94); }
+
+/* Bandeau : une grande pilule inclinée */
+.marquee { background: var(--orange); color: var(--cream); border-radius: 999px; margin: -2.2rem 3% 0; transform: rotate(-2deg); }
+
+/* À propos : fond pivoine */
+#apropos, #parcours { max-width: none !important; padding-inline: max(16px, calc((100% - var(--maxw)) / 2)) !important; }
+#apropos { background: var(--peony); }
+.skills li { background: transparent; border-color: var(--burgundy); }
+.skills li:nth-child(odd) { transform: rotate(-2deg); }
+.skills li:nth-child(even) { transform: rotate(1.5deg); }
+.skills li:nth-child(3n+1):hover { background: var(--fuchsia); color: #fff; border-color: var(--fuchsia); }
+.skills li:nth-child(3n+2):hover { background: var(--orange); color: #fff; border-color: var(--orange); }
+.skills li:nth-child(3n):hover { background: var(--pistachio); }
+
+/* Projets */
+.card { border-color: var(--burgundy); box-shadow: 6px 6px 0 var(--burgundy); }
+.card:hover { box-shadow: 10px 10px 0 var(--fuchsia); }
+.card:nth-child(3n+1) .visual { background: var(--fuchsia); color: var(--peony); }
+.card:nth-child(3n+2) .visual { background: var(--orange); color: var(--cream); }
+.card:nth-child(3n) .visual { background: var(--pistachio); color: var(--burgundy); }
+.tag { background: var(--peony); color: var(--burgundy); }
+
+/* Parcours : fond pistache */
+#parcours { background: var(--pistachio); }
+.timeline { border-color: var(--burgundy); }
+.timeline li::before { background: var(--orange); border-color: var(--pistachio); box-shadow: 0 0 0 3px var(--burgundy); }
+.when { color: var(--burgundy); }
+
+/* Contact : fond fuchsia */
+main section.contact, footer { background: var(--fuchsia); }
+.contact h2 { color: var(--peony); }
+main section.contact h2::after { color: var(--pistachio); }
+.contact .btn { background: var(--burgundy); border-color: var(--burgundy); color: var(--peony); }
+.contact .btn.ghost { background: transparent; border-color: var(--peony); color: var(--peony); }
+footer { color: var(--peony); }
