@@ -7,198 +7,219 @@
   <meta name="description" content="Portfolio de Louane Paquet, chargée de communication. Portfolio of Louane Paquet, communications officer.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Instrument+Serif:ital@0;1&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;1,6..96,400;1,6..96,500&family=Montserrat:wght@600;700&family=Sofia+Sans+Condensed:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <!-- ============================================================
        COMMENT MODIFIER CE SITE
-       Chaque texte existe en deux versions :
-         <span lang="fr">texte en français</span>
-         <span lang="en">English text</span>
-       Les passages entre [crochets] sont à remplacer par tes contenus.
-       Les couleurs sont en haut de style.css.
+       - Chaque texte existe en deux versions :
+           <span lang="fr">texte en français</span>
+           <span lang="en">English text</span>
+       - Les passages entre [crochets] sont à remplacer par tes contenus.
+       - Pour mettre une photo dans un cadre, remplace son contenu par :
+           <img src="images/ma-photo.jpg" alt="description">
+       - Les couleurs sont en haut de style.css.
        ============================================================ -->
 
-  <!-- BANDEAU DE UNE, comme un magazine -->
-  <header class="masthead">
-    <span class="mono">N°01</span>
-    <span class="mono hide-sm"><span lang="fr">Portfolio · Communication &amp; médias</span><span lang="en">Portfolio · Communications &amp; media</span></span>
-    <nav class="mono">
-      <a href="#projets"><span lang="fr">Projets</span><span lang="en">Work</span></a>
-      <a href="#apropos"><span lang="fr">Moi</span><span lang="en">Me</span></a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <button class="lang mono" id="lang-toggle" aria-label="Switch language">EN</button>
+  <!-- Les formes graphiques (fleurs, étoiles) réutilisées partout -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="f-x" viewBox="0 0 100 100"><ellipse cx="50" cy="50" rx="46" ry="15" transform="rotate(45 50 50)" fill="currentColor"/><ellipse cx="50" cy="50" rx="46" ry="15" transform="rotate(-45 50 50)" fill="currentColor"/></symbol>
+    <symbol id="f-star" viewBox="0 0 100 100"><path d="M50 0C53 38 62 47 100 50C62 53 53 62 50 100C47 62 38 53 0 50C38 47 47 38 50 0Z" fill="currentColor"/></symbol>
+    <symbol id="f-flower" viewBox="0 0 100 100"><g fill="currentColor"><circle cx="50" cy="24" r="20"/><circle cx="72.5" cy="37" r="20"/><circle cx="72.5" cy="63" r="20"/><circle cx="50" cy="76" r="20"/><circle cx="27.5" cy="63" r="20"/><circle cx="27.5" cy="37" r="20"/></g></symbol>
+    <symbol id="f-daisy" viewBox="0 0 100 100"><g fill="currentColor"><ellipse cx="50" cy="25" rx="9" ry="24"/><ellipse cx="50" cy="25" rx="9" ry="24" transform="rotate(45 50 50)"/><ellipse cx="50" cy="25" rx="9" ry="24" transform="rotate(90 50 50)"/><ellipse cx="50" cy="25" rx="9" ry="24" transform="rotate(135 50 50)"/><ellipse cx="50" cy="25" rx="9" ry="24" transform="rotate(180 50 50)"/><ellipse cx="50" cy="25" rx="9" ry="24" transform="rotate(225 50 50)"/><ellipse cx="50" cy="25" rx="9" ry="24" transform="rotate(270 50 50)"/><ellipse cx="50" cy="25" rx="9" ry="24" transform="rotate(315 50 50)"/></g></symbol>
+    <symbol id="f-badge" viewBox="0 0 100 100"><path fill="currentColor" d="M50 2l8 14 15-7 2 16 16 1-6 15 14 9-13 10 9 13-16 4 2 16-16-3-6 15-11-12-11 12-6-15-16 3 2-16-16-4 9-13-13-10 14-9-6-15 16-1 2-16 15 7z"/></symbol>
+    <symbol id="f-burst" viewBox="0 0 100 100"><g stroke="currentColor" stroke-width="1.6"><path d="M50 4V96M4 50H96M17 17L83 83M83 17L17 83M27 7L73 93M73 7L27 93M7 27L93 73M93 27L7 73M38 5L62 95M62 5L38 95M5 38L95 62M5 62L95 38"/></g><circle cx="50" cy="50" r="6" fill="currentColor"/></symbol>
+  </svg>
+
+  <!-- Menu flottant -->
+  <header class="nav">
+    <a href="#accueil" class="nav-logo">L·P</a>
+    <a href="#moi"><span lang="fr">moi</span><span lang="en">me</span></a>
+    <a href="#projets"><span lang="fr">projets</span><span lang="en">work</span></a>
+    <a href="#contact">contact</a>
+    <button class="lang" id="lang-toggle" aria-label="Switch language">EN</button>
   </header>
 
   <main>
-    <!-- UNE : le nom en très grand + les pilules à déplacer -->
-    <section class="cover" id="accueil">
-      <h1>
-        <span class="first">Louane</span>
-        <span class="last">Paquet</span>
-      </h1>
+    <!-- ================= 1. COUVERTURE ================= -->
+    <section class="slide cover" id="accueil">
+      <div class="meta top"><span>2027</span><span>portfolio</span></div>
 
-      <!-- Les pilules : modifie les mots, ajoute-en ou enlève-en -->
-      <div class="pills" aria-hidden="true">
-        <span class="pill p-fuchsia" style="--x:6%;--y:8%;--r:-8deg"><span lang="fr">stratégie</span><span lang="en">strategy</span></span>
-        <span class="pill p-orange" style="--x:62%;--y:2%;--r:6deg"><span lang="fr">médias</span><span lang="en">media</span></span>
-        <span class="pill p-pistachio" style="--x:74%;--y:58%;--r:-4deg">Montréal</span>
-        <span class="pill p-burgundy" style="--x:44%;--y:70%;--r:9deg">Vancouver</span>
-        <span class="pill p-peony" style="--x:12%;--y:66%;--r:4deg">FR / EN</span>
-        <span class="pill p-orange" style="--x:84%;--y:30%;--r:-12deg"><span lang="fr">contenus</span><span lang="en">content</span></span>
-      </div>
-      <p class="hint mono"><span lang="fr">↑ attrape une pilule</span><span lang="en">↑ grab a pill</span></p>
-    </section>
-
-    <!-- ÉDITO -->
-    <section class="edito">
-      <p class="kicker mono"><span lang="fr">Édito</span><span lang="en">Editor's note</span></p>
-      <p class="big">
-        <span lang="fr">Chargée de communication en devenir, je fabrique des messages qui <em>donnent envie</em> de s'engager. Disponible dès <mark class="m-pistachio">octobre 2027</mark>, cap sur <mark class="m-peony">Montréal</mark> et <mark class="m-orange">Vancouver</mark>.</span>
-        <span lang="en">Communications professional in the making, I craft messages that <em>make people want</em> to get involved. Available from <mark class="m-pistachio">October 2027</mark>, heading for <mark class="m-peony">Montréal</mark> and <mark class="m-orange">Vancouver</mark>.</span>
-      </p>
-      <a class="cv mono" href="cv-louane-paquet.pdf"><span lang="fr">Télécharger mon CV ↓</span><span lang="en">Download my resume ↓</span></a>
-    </section>
-
-    <!-- PROJETS : un sommaire. Clique sur une ligne pour l'ouvrir.
-         Pour ajouter un projet, copie un bloc <details> entier. -->
-    <section id="projets" class="index">
-      <div class="section-head">
-        <h2><span lang="fr">Au sommaire</span><span lang="en">In this issue</span></h2>
-        <p class="mono"><span lang="fr">Projets choisis</span><span lang="en">Selected work</span></p>
+      <div class="title-block">
+        <p class="script"><span lang="fr">le portfolio de</span><span lang="en">the portfolio of</span></p>
+        <h1>
+          <span class="serif">Louane</span>
+          <span class="bar">PAQUET</span>
+        </h1>
+        <p class="script big"><span lang="fr">chargée de communication</span><span lang="en">communications officer</span></p>
+        <p class="badge"><span lang="fr">disponible dès octobre 2027</span><span lang="en">available from October 2027</span></p>
       </div>
 
-      <details class="row" style="--c:var(--fuchsia)">
-        <summary>
-          <span class="num mono">01</span>
-          <span class="title"><span lang="fr">[Titre du projet 1]</span><span lang="en">[Project 1 title]</span></span>
-          <span class="where mono">[La Poste · campagne interne]</span>
-          <span class="plus" aria-hidden="true">+</span>
-        </summary>
-        <div class="body">
-          <div class="visual">[visuel]</div>
-          <dl>
-            <dt class="mono"><span lang="fr">Objectif</span><span lang="en">Goal</span></dt>
-            <dd><span lang="fr">[Le besoin ou le problème de départ.]</span><span lang="en">[The need or problem.]</span></dd>
-            <dt class="mono"><span lang="fr">Mon rôle</span><span lang="en">My role</span></dt>
-            <dd><span lang="fr">[Ce que j'ai fait moi-même, avec qui.]</span><span lang="en">[What I did myself, with whom.]</span></dd>
-            <dt class="mono"><span lang="fr">Résultat</span><span lang="en">Outcome</span></dt>
-            <dd><span lang="fr">[Un chiffre ou un retour concret.]</span><span lang="en">[A figure or concrete feedback.]</span></dd>
-          </dl>
-        </div>
-      </details>
+      <!-- Les vignettes autour du titre : remplace les formes par tes photos si tu veux -->
+      <div class="stickers">
+        <figure class="stk s1" style="--bg:var(--lilac);--fg:var(--sangria)"><div class="pic"><svg><use href="#f-x"/></svg></div><figcaption><span lang="fr">stratégie</span><span lang="en">strategy</span></figcaption></figure>
+        <figure class="stk s2" style="--bg:var(--sangria);--fg:var(--pink-soft)"><div class="pic"><svg><use href="#f-daisy"/></svg></div><figcaption><span lang="fr">médias</span><span lang="en">media</span></figcaption></figure>
+        <figure class="stk s3" style="--bg:var(--pistachio);--fg:var(--blue-deep)"><div class="pic"><svg><use href="#f-burst"/></svg></div><figcaption><span lang="fr">contenus</span><span lang="en">content</span></figcaption></figure>
+        <figure class="stk s4" style="--bg:var(--cornflower);--fg:var(--forest)"><div class="pic"><svg><use href="#f-flower"/></svg></div><figcaption>Montréal</figcaption></figure>
+        <figure class="stk s5" style="--bg:var(--butter);--fg:var(--sangria)"><div class="pic"><svg><use href="#f-badge"/></svg></div><figcaption>Vancouver</figcaption></figure>
+        <figure class="stk s6" style="--bg:var(--orange);--fg:var(--lilac)"><div class="pic"><svg><use href="#f-star"/></svg></div><figcaption>FR · EN</figcaption></figure>
+      </div>
 
-      <details class="row" style="--c:var(--orange)">
-        <summary>
-          <span class="num mono">02</span>
-          <span class="title"><span lang="fr">[Titre du projet 2]</span><span lang="en">[Project 2 title]</span></span>
-          <span class="where mono">[Audencia · projet d'école]</span>
-          <span class="plus" aria-hidden="true">+</span>
-        </summary>
-        <div class="body">
-          <div class="visual">[visuel]</div>
-          <dl>
-            <dt class="mono"><span lang="fr">Objectif</span><span lang="en">Goal</span></dt>
-            <dd><span lang="fr">[Le besoin ou le problème de départ.]</span><span lang="en">[The need or problem.]</span></dd>
-            <dt class="mono"><span lang="fr">Mon rôle</span><span lang="en">My role</span></dt>
-            <dd><span lang="fr">[Ce que j'ai fait moi-même, avec qui.]</span><span lang="en">[What I did myself, with whom.]</span></dd>
-            <dt class="mono"><span lang="fr">Résultat</span><span lang="en">Outcome</span></dt>
-            <dd><span lang="fr">[Un chiffre ou un retour concret.]</span><span lang="en">[A figure or concrete feedback.]</span></dd>
-          </dl>
-        </div>
-      </details>
-
-      <details class="row" style="--c:var(--pistachio)">
-        <summary>
-          <span class="num mono">03</span>
-          <span class="title"><span lang="fr">[Titre du projet 3]</span><span lang="en">[Project 3 title]</span></span>
-          <span class="where mono">[Projet personnel]</span>
-          <span class="plus" aria-hidden="true">+</span>
-        </summary>
-        <div class="body">
-          <div class="visual">[visuel]</div>
-          <dl>
-            <dt class="mono"><span lang="fr">Objectif</span><span lang="en">Goal</span></dt>
-            <dd><span lang="fr">[Le besoin ou le problème de départ.]</span><span lang="en">[The need or problem.]</span></dd>
-            <dt class="mono"><span lang="fr">Mon rôle</span><span lang="en">My role</span></dt>
-            <dd><span lang="fr">[Ce que j'ai fait moi-même, avec qui.]</span><span lang="en">[What I did myself, with whom.]</span></dd>
-            <dt class="mono"><span lang="fr">Résultat</span><span lang="en">Outcome</span></dt>
-            <dd><span lang="fr">[Un chiffre ou un retour concret.]</span><span lang="en">[A figure or concrete feedback.]</span></dd>
-          </dl>
-        </div>
-      </details>
+      <div class="meta bottom"><span>Louane Paquet</span><span>louanepaquet.github.io</span></div>
     </section>
 
-    <!-- À PROPOS : portrait façon interview -->
-    <section id="apropos" class="interview">
-      <div class="portrait">
-        <div class="photo"><span lang="fr">[ta photo]</span><span lang="en">[your photo]</span></div>
-        <span class="sticker">Hello!</span>
-      </div>
-      <div>
-        <h2><span lang="fr">L'interview</span><span lang="en">The interview</span></h2>
-        <p class="q"><span lang="fr">— Qui es-tu ?</span><span lang="en">— Who are you?</span></p>
+    <!-- ================= 2. QUI SUIS-JE ================= -->
+    <section class="slide split" id="moi">
+      <div class="meta top"><span>2027</span><span lang="fr">qui suis-je</span><span lang="en">about me</span></div>
+      <div class="text">
+        <svg class="deco spin" style="color:var(--pink)"><use href="#f-daisy"/></svg>
+        <h2><span lang="fr">Bonjour !</span><span lang="en">Hello!</span></h2>
         <p>
           <span lang="fr">Je termine le Grade de Master « Responsable stratégie communication et média » à Audencia, en alternance à La Poste. [2 ou 3 phrases sur ce qui te motive dans la communication.]</span>
           <span lang="en">I am completing Audencia's Master-level programme in Communication and Media Strategy, as an apprentice at La Poste, the French postal group. [2 or 3 sentences on what drives you.]</span>
         </p>
-        <p class="q"><span lang="fr">— Et en dehors du travail ?</span><span lang="en">— And outside work?</span></p>
-        <p><span lang="fr">[Ce qui te passionne : voile, médias, engagement public…]</span><span lang="en">[What you love: sailing, media, public service…]</span></p>
-        <p class="q"><span lang="fr">— Ta boîte à outils ?</span><span lang="en">— Your toolbox?</span></p>
-        <ul class="tools">
-          <li><span lang="fr">[Compétence 1]</span><span lang="en">[Skill 1]</span></li>
-          <li><span lang="fr">[Compétence 2]</span><span lang="en">[Skill 2]</span></li>
-          <li><span lang="fr">[Compétence 3]</span><span lang="en">[Skill 3]</span></li>
-          <li><span lang="fr">[Outil]</span><span lang="en">[Tool]</span></li>
-          <li><span lang="fr">Français · anglais</span><span lang="en">French · English</span></li>
+        <p>
+          <span lang="fr">[Ce qui te passionne en dehors du travail : voile, médias, engagement public…]</span>
+          <span lang="en">[What you love outside work: sailing, media, public service…]</span>
+        </p>
+        <ul class="tags">
+          <li style="--t:var(--pink-soft)"><span lang="fr">[compétence 1]</span><span lang="en">[skill 1]</span></li>
+          <li style="--t:var(--pistachio)"><span lang="fr">[compétence 2]</span><span lang="en">[skill 2]</span></li>
+          <li style="--t:var(--butter)"><span lang="fr">[compétence 3]</span><span lang="en">[skill 3]</span></li>
+          <li style="--t:var(--cornflower)"><span lang="fr">[outil]</span><span lang="en">[tool]</span></li>
+          <li style="--t:var(--lilac)"><span lang="fr">français · anglais</span><span lang="en">French · English</span></li>
         </ul>
       </div>
-    </section>
-
-    <!-- PARCOURS : comme un ours de magazine -->
-    <section class="ours">
-      <h2><span lang="fr">Parcours</span><span lang="en">Track record</span></h2>
-      <ul>
-        <li>
-          <span class="what"><span lang="fr">Alternante en communication, La Poste</span><span lang="en">Communications apprentice, La Poste</span></span>
-          <span class="dots"></span>
-          <span class="when mono">[20XX]–2027</span>
-        </li>
-        <li>
-          <span class="what"><span lang="fr">Grade de Master, stratégie communication &amp; média, Audencia</span><span lang="en">Master-level degree, Communication &amp; Media Strategy, Audencia</span></span>
-          <span class="dots"></span>
-          <span class="when mono">[20XX]–2027</span>
-        </li>
-        <li>
-          <span class="what"><span lang="fr">[Expérience ou diplôme précédent]</span><span lang="en">[Previous role or degree]</span></span>
-          <span class="dots"></span>
-          <span class="when mono">[Dates]</span>
-        </li>
-      </ul>
-    </section>
-
-    <!-- CONTACT -->
-    <section id="contact" class="contact">
-      <div class="ticker" aria-hidden="true">
-        <div class="t-track">
-          <span>Écris-moi</span><i>✶</i><span>Write to me</span><i>✶</i><span>Écris-moi</span><i>✶</i><span>Write to me</span><i>✶</i>
-          <span>Écris-moi</span><i>✶</i><span>Write to me</span><i>✶</i><span>Écris-moi</span><i>✶</i><span>Write to me</span><i>✶</i>
-        </div>
+      <div class="collage">
+        <div class="frame f-a"><span lang="fr">[ta photo]</span><span lang="en">[your photo]</span></div>
+        <div class="frame f-b" style="--bg:var(--cornflower)"><svg><use href="#f-flower"/></svg></div>
+        <svg class="deco pop" style="color:var(--pink)"><use href="#f-daisy"/></svg>
       </div>
-      <a class="mail" href="mailto:[ton-adresse-pro@exemple.com]">[ton-adresse-pro@exemple.com]</a>
-      <p class="links mono">
-        <a href="https://www.linkedin.com/in/[ton-profil]">LinkedIn ↗</a>
-        <a href="cv-louane-paquet.pdf">CV ↓</a>
-      </p>
+      <div class="meta bottom"><span>Louane Paquet</span><span>louanepaquet.github.io</span></div>
+    </section>
+
+    <!-- ================= 3 à 5. PROJETS =================
+         Pour ajouter un projet : copie une <section class="slide split project"> entière. -->
+    <section class="slide split project" id="projets">
+      <div class="meta top"><span>[20XX]</span><span>La Poste</span></div>
+      <div class="collage">
+        <div class="frame f-a" style="--bg:var(--pink-soft)">[visuel 1]</div>
+        <div class="frame f-b" style="--bg:var(--butter)">[visuel 2]</div>
+        <div class="frame f-c" style="--bg:var(--pistachio)">[visuel 3]</div>
+        <svg class="deco pop" style="color:var(--pink)"><use href="#f-daisy"/></svg>
+      </div>
+      <div class="text">
+        <p class="pill" style="--t:var(--butter)">[campagne interne]</p>
+        <h2><span lang="fr">[Projet 1]</span><span lang="en">[Project 1]</span></h2>
+        <dl>
+          <dt><span lang="fr">l'objectif</span><span lang="en">the goal</span></dt>
+          <dd><span lang="fr">[Le besoin ou le problème de départ.]</span><span lang="en">[The need or problem.]</span></dd>
+          <dt><span lang="fr">mon rôle</span><span lang="en">my role</span></dt>
+          <dd><span lang="fr">[Ce que j'ai fait moi-même, avec qui.]</span><span lang="en">[What I did myself, with whom.]</span></dd>
+          <dt><span lang="fr">le résultat</span><span lang="en">the outcome</span></dt>
+          <dd><span lang="fr">[Un chiffre ou un retour concret.]</span><span lang="en">[A figure or concrete feedback.]</span></dd>
+        </dl>
+      </div>
+      <div class="meta bottom"><span>01</span><span lang="fr">projets</span><span lang="en">work</span></div>
+    </section>
+
+    <section class="slide split project flip">
+      <div class="meta top"><span>[20XX]</span><span>Audencia</span></div>
+      <div class="text">
+        <p class="pill" style="--t:var(--pink-soft)">[projet d'école]</p>
+        <h2><span lang="fr">[Projet 2]</span><span lang="en">[Project 2]</span></h2>
+        <dl>
+          <dt><span lang="fr">l'objectif</span><span lang="en">the goal</span></dt>
+          <dd><span lang="fr">[Le besoin ou le problème de départ.]</span><span lang="en">[The need or problem.]</span></dd>
+          <dt><span lang="fr">mon rôle</span><span lang="en">my role</span></dt>
+          <dd><span lang="fr">[Ce que j'ai fait moi-même, avec qui.]</span><span lang="en">[What I did myself, with whom.]</span></dd>
+          <dt><span lang="fr">le résultat</span><span lang="en">the outcome</span></dt>
+          <dd><span lang="fr">[Un chiffre ou un retour concret.]</span><span lang="en">[A figure or concrete feedback.]</span></dd>
+        </dl>
+      </div>
+      <div class="collage">
+        <div class="frame f-a" style="--bg:var(--cornflower)">[visuel 1]</div>
+        <div class="frame f-b" style="--bg:var(--lilac)">[visuel 2]</div>
+        <div class="frame f-c" style="--bg:var(--butter)">[visuel 3]</div>
+        <svg class="deco pop" style="color:var(--orange)"><use href="#f-star"/></svg>
+      </div>
+      <div class="meta bottom"><span>02</span><span lang="fr">projets</span><span lang="en">work</span></div>
+    </section>
+
+    <section class="slide split project">
+      <div class="meta top"><span>[20XX]</span><span lang="fr">perso</span><span lang="en">personal</span></div>
+      <div class="collage">
+        <div class="frame f-a" style="--bg:var(--pistachio)">[visuel 1]</div>
+        <div class="frame f-b" style="--bg:var(--pink-soft)">[visuel 2]</div>
+        <div class="frame f-c" style="--bg:var(--cornflower)">[visuel 3]</div>
+        <svg class="deco pop" style="color:var(--sangria)"><use href="#f-badge"/></svg>
+      </div>
+      <div class="text">
+        <p class="pill" style="--t:var(--pistachio)">[projet personnel]</p>
+        <h2><span lang="fr">[Projet 3]</span><span lang="en">[Project 3]</span></h2>
+        <dl>
+          <dt><span lang="fr">l'objectif</span><span lang="en">the goal</span></dt>
+          <dd><span lang="fr">[Le besoin ou le problème de départ.]</span><span lang="en">[The need or problem.]</span></dd>
+          <dt><span lang="fr">mon rôle</span><span lang="en">my role</span></dt>
+          <dd><span lang="fr">[Ce que j'ai fait moi-même, avec qui.]</span><span lang="en">[What I did myself, with whom.]</span></dd>
+          <dt><span lang="fr">le résultat</span><span lang="en">the outcome</span></dt>
+          <dd><span lang="fr">[Un chiffre ou un retour concret.]</span><span lang="en">[A figure or concrete feedback.]</span></dd>
+        </dl>
+      </div>
+      <div class="meta bottom"><span>03</span><span lang="fr">projets</span><span lang="en">work</span></div>
+    </section>
+
+    <!-- ================= 6. PARCOURS ================= -->
+    <section class="slide path">
+      <div class="meta top"><span>2027</span><span lang="fr">parcours</span><span lang="en">background</span></div>
+      <h2 class="center"><span lang="fr">Mon parcours</span><span lang="en">My journey</span></h2>
+      <ol class="steps">
+        <li style="--t:var(--pink-soft)">
+          <svg><use href="#f-x"/></svg>
+          <p class="when">[20XX] – 2027</p>
+          <h3><span lang="fr">Alternante en communication</span><span lang="en">Communications apprentice</span></h3>
+          <p>La Poste · <span lang="fr">[intitulé exact du poste]</span><span lang="en">[exact job title]</span></p>
+        </li>
+        <li style="--t:var(--pistachio)">
+          <svg><use href="#f-flower"/></svg>
+          <p class="when">[20XX] – 2027</p>
+          <h3><span lang="fr">Grade de Master</span><span lang="en">Master-level degree</span></h3>
+          <p><span lang="fr">Stratégie communication &amp; média · Audencia</span><span lang="en">Communication &amp; Media Strategy · Audencia</span></p>
+        </li>
+        <li style="--t:var(--cornflower)">
+          <svg><use href="#f-star"/></svg>
+          <p class="when">[dates]</p>
+          <h3><span lang="fr">[Expérience précédente]</span><span lang="en">[Previous experience]</span></h3>
+          <p><span lang="fr">[Une ligne de description]</span><span lang="en">[One-line description]</span></p>
+        </li>
+      </ol>
+      <div class="meta bottom"><span>Louane Paquet</span><span>louanepaquet.github.io</span></div>
+    </section>
+
+    <!-- ================= 7. CONTACT ================= -->
+    <section class="slide split contact" id="contact">
+      <div class="meta top"><span>2027</span><span>contact</span></div>
+      <div class="text">
+        <svg class="deco spin" style="color:var(--pink)"><use href="#f-daisy"/></svg>
+        <h2><span lang="fr">Parlons-en</span><span lang="en">Let's talk</span></h2>
+        <p><span lang="fr">Je cherche un poste de chargée de communication à partir d'octobre 2027, au Canada ou ailleurs.</span><span lang="en">I am looking for a communications role from October 2027, in Canada or beyond.</span></p>
+        <ul class="links">
+          <li style="--t:var(--pink-soft)"><a href="mailto:[ton-adresse-pro@exemple.com]">[ton-adresse-pro@exemple.com]</a></li>
+          <li style="--t:var(--pistachio)"><a href="https://www.linkedin.com/in/[ton-profil]">LinkedIn</a></li>
+          <li style="--t:var(--butter)"><a href="cv-louane-paquet.pdf"><span lang="fr">mon CV</span><span lang="en">my resume</span></a></li>
+        </ul>
+      </div>
+      <div class="collage">
+        <div class="frame f-a" style="--bg:var(--sangria);--fg:var(--pink-soft)"><svg><use href="#f-daisy"/></svg></div>
+        <div class="frame f-b" style="--bg:var(--butter);--fg:var(--orange)"><svg><use href="#f-badge"/></svg></div>
+        <svg class="deco pop" style="color:var(--cornflower)"><use href="#f-star"/></svg>
+      </div>
+      <div class="meta bottom"><span>Louane Paquet</span><span>louanepaquet.github.io</span></div>
     </section>
   </main>
 
-  <footer class="mono">
-    <span>© 2026 Louane Paquet</span>
-    <span><span lang="fr">Fait main, avec amour et pistache</span><span lang="en">Handmade, with love and pistachio</span></span>
-  </footer>
+  <footer><span lang="fr">fait main avec amour</span><span lang="en">handmade with love</span> · © 2026 Louane Paquet</footer>
 
   <script>
     // Bascule FR / EN, mémorisée dans le navigateur
