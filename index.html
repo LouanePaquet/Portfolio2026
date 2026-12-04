@@ -7,7 +7,7 @@
   <meta name="description" content="Portfolio de Louane Paquet, chargée de communication. Portfolio of Louane Paquet, communications officer.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -33,28 +33,39 @@
   <main>
     <!-- ACCUEIL / HERO -->
     <section id="accueil" class="hero">
-      <p class="eyebrow">
-        <span lang="fr">Communication · Stratégie · Médias</span>
-        <span lang="en">Communications · Strategy · Media</span>
+      <div class="blobs" aria-hidden="true"><span></span><span></span><span></span></div>
+      <p class="eyebrow reveal">
+        <span lang="fr">Bonjour, moi c'est</span>
+        <span lang="en">Hi, I'm</span>
       </p>
-      <h1>Louane Paquet</h1>
-      <p class="lead">
-        <span lang="fr">Chargée de communication en devenir, je construis des messages clairs et des contenus qui donnent envie de s'engager.</span>
-        <span lang="en">Communications professional who builds clear messages and content that makes people want to get involved.</span>
+      <h1 class="reveal"><span class="line">Louane</span><span class="line outline">Paquet</span></h1>
+      <p class="lead reveal">
+        <span lang="fr">Je crée des <b class="rotate" data-words="campagnes|histoires|communautés|contenus|liens">campagnes</b><br>qui donnent envie de s'engager.</span>
+        <span lang="en">I create <b class="rotate" data-words="campaigns|stories|communities|content|connections">campaigns</b><br>that make people want to get involved.</span>
       </p>
-      <p class="dispo">
-        <span lang="fr">Disponible dès octobre 2027 · Ouverte à la mobilité internationale (Montréal, Vancouver)</span>
-        <span lang="en">Available from October 2027 · Open to international mobility (Montréal, Vancouver)</span>
+      <p class="dispo reveal">
+        <span class="pulse" aria-hidden="true"></span>
+        <span lang="fr">Disponible dès octobre 2027 · Montréal, Vancouver</span>
+        <span lang="en">Available from October 2027 · Montréal, Vancouver</span>
       </p>
-      <div class="cta">
-        <a class="btn" href="#projets"><span lang="fr">Voir mes projets</span><span lang="en">See my work</span></a>
-        <a class="btn ghost" href="cv-louane-paquet.pdf"><span lang="fr">Télécharger mon CV</span><span lang="en">Download my resume</span></a>
+      <div class="cta reveal">
+        <a class="btn" href="#projets"><span lang="fr">Voir mes projets</span><span lang="en">See my work</span> <span aria-hidden="true">→</span></a>
+        <a class="btn ghost" href="cv-louane-paquet.pdf"><span lang="fr">Mon CV</span><span lang="en">My resume</span></a>
       </div>
+      <a class="scroll-hint" href="#apropos" aria-label="Défiler">↓</a>
     </section>
+
+    <!-- BANDEAU QUI DÉFILE : modifie les mots entre les <span> -->
+    <div class="marquee" aria-hidden="true">
+      <div class="track">
+        <span>Stratégie de communication</span><span>✦</span><span>Médias</span><span>✦</span><span>Contenus</span><span>✦</span><span>Français · English</span><span>✦</span><span>Montréal</span><span>✦</span><span>Vancouver</span><span>✦</span>
+        <span>Stratégie de communication</span><span>✦</span><span>Médias</span><span>✦</span><span>Contenus</span><span>✦</span><span>Français · English</span><span>✦</span><span>Montréal</span><span>✦</span><span>Vancouver</span><span>✦</span>
+      </div>
+    </div>
 
     <!-- À PROPOS -->
     <section id="apropos">
-      <h2><span lang="fr">À propos</span><span lang="en">About me</span></h2>
+      <h2 class="reveal"><span lang="fr">À propos</span><span lang="en">About me</span></h2>
       <div class="two-col">
         <div>
           <p>
@@ -78,11 +89,11 @@
 
     <!-- PROJETS -->
     <section id="projets">
-      <h2><span lang="fr">Projets</span><span lang="en">Selected work</span></h2>
+      <h2 class="reveal"><span lang="fr">Projets</span><span lang="en">Selected work</span></h2>
       <div class="cards">
         <!-- Copie ce bloc <article> pour ajouter un projet -->
-        <article class="card">
-          <div class="visual">[visuel]</div>
+        <article class="card reveal">
+          <div class="visual"><span>[visuel]</span></div>
           <p class="tag">[La Poste · Campagne interne]</p>
           <h3><span lang="fr">[Titre du projet 1]</span><span lang="en">[Project 1 title]</span></h3>
           <p>
@@ -90,8 +101,8 @@
             <span lang="en"><strong>Goal:</strong> [the need or problem.]<br><strong>My role:</strong> [what I did myself, with whom.]<br><strong>Outcome:</strong> [a figure or concrete feedback.]</span>
           </p>
         </article>
-        <article class="card">
-          <div class="visual">[visuel]</div>
+        <article class="card reveal">
+          <div class="visual"><span>[visuel]</span></div>
           <p class="tag">[Audencia · Projet d'école]</p>
           <h3><span lang="fr">[Titre du projet 2]</span><span lang="en">[Project 2 title]</span></h3>
           <p>
@@ -99,8 +110,8 @@
             <span lang="en"><strong>Goal:</strong> [the need or problem.]<br><strong>My role:</strong> [what I did myself, with whom.]<br><strong>Outcome:</strong> [a figure or concrete feedback.]</span>
           </p>
         </article>
-        <article class="card">
-          <div class="visual">[visuel]</div>
+        <article class="card reveal">
+          <div class="visual"><span>[visuel]</span></div>
           <p class="tag">[Projet personnel]</p>
           <h3><span lang="fr">[Titre du projet 3]</span><span lang="en">[Project 3 title]</span></h3>
           <p>
@@ -113,19 +124,19 @@
 
     <!-- PARCOURS -->
     <section id="parcours">
-      <h2><span lang="fr">Parcours</span><span lang="en">Experience &amp; education</span></h2>
+      <h2 class="reveal"><span lang="fr">Parcours</span><span lang="en">Experience &amp; education</span></h2>
       <ol class="timeline">
-        <li>
+        <li class="reveal">
           <p class="when">[20XX] – 2027</p>
           <h3><span lang="fr">Alternante en communication · La Poste</span><span lang="en">Communications apprentice · La Poste</span></h3>
           <p><span lang="fr">[Intitulé exact du poste et 2 missions principales.]</span><span lang="en">[Exact job title and 2 main responsibilities.]</span></p>
         </li>
-        <li>
+        <li class="reveal">
           <p class="when">[20XX] – 2027</p>
           <h3><span lang="fr">Grade de Master, Responsable stratégie communication et média · Audencia</span><span lang="en">Master-level degree, Communication and Media Strategy · Audencia Business School</span></h3>
           <p><span lang="fr">Formation en apprentissage, Nantes.</span><span lang="en">Work-study programme, Nantes, France.</span></p>
         </li>
-        <li>
+        <li class="reveal">
           <p class="when">[Dates]</p>
           <h3><span lang="fr">[Expérience ou diplôme précédent]</span><span lang="en">[Previous role or degree]</span></h3>
           <p><span lang="fr">[Une ligne de description.]</span><span lang="en">[One-line description.]</span></p>
@@ -135,7 +146,7 @@
 
     <!-- CONTACT -->
     <section id="contact" class="contact">
-      <h2><span lang="fr">Travaillons ensemble</span><span lang="en">Let's work together</span></h2>
+      <h2 class="reveal"><span lang="fr">Travaillons ensemble</span><span lang="en">Let's work together</span></h2>
       <p>
         <span lang="fr">Je cherche un poste de chargée de communication à partir d'octobre 2027. Écrivez-moi !</span>
         <span lang="en">I am looking for a communications role starting October 2027. Get in touch!</span>
@@ -168,5 +179,6 @@
       btn.addEventListener('click', function () { set(root.lang === 'fr' ? 'en' : 'fr'); });
     })();
   </script>
+  <script src="anim.js"></script>
 </body>
 </html>
