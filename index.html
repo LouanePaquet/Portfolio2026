@@ -7,7 +7,7 @@
   <meta name="description" content="Portfolio de Louane Paquet, chargée de communication. Portfolio of Louane Paquet, communications officer.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Instrument+Serif:ital@0;1&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -17,149 +17,187 @@
          <span lang="fr">texte en français</span>
          <span lang="en">English text</span>
        Les passages entre [crochets] sont à remplacer par tes contenus.
+       Les couleurs sont en haut de style.css.
        ============================================================ -->
 
-  <header class="top">
-    <a class="logo" href="#accueil">LP</a>
-    <nav>
-      <a href="#apropos"><span lang="fr">À propos</span><span lang="en">About</span></a>
+  <!-- BANDEAU DE UNE, comme un magazine -->
+  <header class="masthead">
+    <span class="mono">N°01</span>
+    <span class="mono hide-sm"><span lang="fr">Portfolio · Communication &amp; médias</span><span lang="en">Portfolio · Communications &amp; media</span></span>
+    <nav class="mono">
       <a href="#projets"><span lang="fr">Projets</span><span lang="en">Work</span></a>
-      <a href="#parcours"><span lang="fr">Parcours</span><span lang="en">Experience</span></a>
+      <a href="#apropos"><span lang="fr">Moi</span><span lang="en">Me</span></a>
       <a href="#contact">Contact</a>
     </nav>
-    <button class="lang" id="lang-toggle" aria-label="Switch language">EN</button>
+    <button class="lang mono" id="lang-toggle" aria-label="Switch language">EN</button>
   </header>
 
   <main>
-    <!-- ACCUEIL / HERO -->
-    <section id="accueil" class="hero">
-      <div class="blobs" aria-hidden="true"><span></span><span></span><span></span></div>
-      <p class="eyebrow reveal">
-        <span lang="fr">Bonjour, moi c'est</span>
-        <span lang="en">Hi, I'm</span>
-      </p>
-      <h1 class="reveal"><span class="line">Louane</span><span class="line outline">Paquet</span></h1>
-      <p class="lead reveal">
-        <span lang="fr">Je crée des <b class="rotate" data-words="campagnes|histoires|communautés|contenus|liens">campagnes</b><br>qui donnent envie de s'engager.</span>
-        <span lang="en">I create <b class="rotate" data-words="campaigns|stories|communities|content|connections">campaigns</b><br>that make people want to get involved.</span>
-      </p>
-      <p class="dispo reveal">
-        <span class="pulse" aria-hidden="true"></span>
-        <span lang="fr">Disponible dès octobre 2027 · Montréal, Vancouver</span>
-        <span lang="en">Available from October 2027 · Montréal, Vancouver</span>
-      </p>
-      <div class="cta reveal">
-        <a class="btn" href="#projets"><span lang="fr">Voir mes projets</span><span lang="en">See my work</span> <span aria-hidden="true">→</span></a>
-        <a class="btn ghost" href="cv-louane-paquet.pdf"><span lang="fr">Mon CV</span><span lang="en">My resume</span></a>
+    <!-- UNE : le nom en très grand + les pilules à déplacer -->
+    <section class="cover" id="accueil">
+      <h1>
+        <span class="first">Louane</span>
+        <span class="last">Paquet</span>
+      </h1>
+
+      <!-- Les pilules : modifie les mots, ajoute-en ou enlève-en -->
+      <div class="pills" aria-hidden="true">
+        <span class="pill p-fuchsia" style="--x:6%;--y:8%;--r:-8deg"><span lang="fr">stratégie</span><span lang="en">strategy</span></span>
+        <span class="pill p-orange" style="--x:62%;--y:2%;--r:6deg"><span lang="fr">médias</span><span lang="en">media</span></span>
+        <span class="pill p-pistachio" style="--x:74%;--y:58%;--r:-4deg">Montréal</span>
+        <span class="pill p-burgundy" style="--x:44%;--y:70%;--r:9deg">Vancouver</span>
+        <span class="pill p-peony" style="--x:12%;--y:66%;--r:4deg">FR / EN</span>
+        <span class="pill p-orange" style="--x:84%;--y:30%;--r:-12deg"><span lang="fr">contenus</span><span lang="en">content</span></span>
       </div>
-      <a class="scroll-hint" href="#apropos" aria-label="Défiler">↓</a>
+      <p class="hint mono"><span lang="fr">↑ attrape une pilule</span><span lang="en">↑ grab a pill</span></p>
     </section>
 
-    <!-- BANDEAU QUI DÉFILE : modifie les mots entre les <span> -->
-    <div class="marquee" aria-hidden="true">
-      <div class="track">
-        <span>Stratégie de communication</span><span>✦</span><span>Médias</span><span>✦</span><span>Contenus</span><span>✦</span><span>Français · English</span><span>✦</span><span>Montréal</span><span>✦</span><span>Vancouver</span><span>✦</span>
-        <span>Stratégie de communication</span><span>✦</span><span>Médias</span><span>✦</span><span>Contenus</span><span>✦</span><span>Français · English</span><span>✦</span><span>Montréal</span><span>✦</span><span>Vancouver</span><span>✦</span>
-      </div>
-    </div>
+    <!-- ÉDITO -->
+    <section class="edito">
+      <p class="kicker mono"><span lang="fr">Édito</span><span lang="en">Editor's note</span></p>
+      <p class="big">
+        <span lang="fr">Chargée de communication en devenir, je fabrique des messages qui <em>donnent envie</em> de s'engager. Disponible dès <mark class="m-pistachio">octobre 2027</mark>, cap sur <mark class="m-peony">Montréal</mark> et <mark class="m-orange">Vancouver</mark>.</span>
+        <span lang="en">Communications professional in the making, I craft messages that <em>make people want</em> to get involved. Available from <mark class="m-pistachio">October 2027</mark>, heading for <mark class="m-peony">Montréal</mark> and <mark class="m-orange">Vancouver</mark>.</span>
+      </p>
+      <a class="cv mono" href="cv-louane-paquet.pdf"><span lang="fr">Télécharger mon CV ↓</span><span lang="en">Download my resume ↓</span></a>
+    </section>
 
-    <!-- À PROPOS -->
-    <section id="apropos">
-      <h2 class="reveal"><span lang="fr">À propos</span><span lang="en">About me</span></h2>
-      <div class="two-col">
-        <div>
-          <p>
-            <span lang="fr">Je suis en dernière année du programme Grade de Master « Responsable stratégie communication et média » à Audencia, en alternance à La Poste. [2 ou 3 phrases sur ce qui te motive dans la communication.]</span>
-            <span lang="en">I am in the final year of Audencia's Master-level programme in Communication and Media Strategy, working as an apprentice at La Poste, the French postal group. [2 or 3 sentences on what drives you in communications.]</span>
-          </p>
-          <p>
-            <span lang="fr">[Ce qui te passionne en dehors du travail : voile, médias, engagement public…]</span>
-            <span lang="en">[What you love outside work: sailing, media, public service…]</span>
-          </p>
+    <!-- PROJETS : un sommaire. Clique sur une ligne pour l'ouvrir.
+         Pour ajouter un projet, copie un bloc <details> entier. -->
+    <section id="projets" class="index">
+      <div class="section-head">
+        <h2><span lang="fr">Au sommaire</span><span lang="en">In this issue</span></h2>
+        <p class="mono"><span lang="fr">Projets choisis</span><span lang="en">Selected work</span></p>
+      </div>
+
+      <details class="row" style="--c:var(--fuchsia)">
+        <summary>
+          <span class="num mono">01</span>
+          <span class="title"><span lang="fr">[Titre du projet 1]</span><span lang="en">[Project 1 title]</span></span>
+          <span class="where mono">[La Poste · campagne interne]</span>
+          <span class="plus" aria-hidden="true">+</span>
+        </summary>
+        <div class="body">
+          <div class="visual">[visuel]</div>
+          <dl>
+            <dt class="mono"><span lang="fr">Objectif</span><span lang="en">Goal</span></dt>
+            <dd><span lang="fr">[Le besoin ou le problème de départ.]</span><span lang="en">[The need or problem.]</span></dd>
+            <dt class="mono"><span lang="fr">Mon rôle</span><span lang="en">My role</span></dt>
+            <dd><span lang="fr">[Ce que j'ai fait moi-même, avec qui.]</span><span lang="en">[What I did myself, with whom.]</span></dd>
+            <dt class="mono"><span lang="fr">Résultat</span><span lang="en">Outcome</span></dt>
+            <dd><span lang="fr">[Un chiffre ou un retour concret.]</span><span lang="en">[A figure or concrete feedback.]</span></dd>
+          </dl>
         </div>
-        <ul class="skills">
-          <li><span lang="fr">[Compétence 1, ex. stratégie éditoriale]</span><span lang="en">[Skill 1, e.g. editorial strategy]</span></li>
+      </details>
+
+      <details class="row" style="--c:var(--orange)">
+        <summary>
+          <span class="num mono">02</span>
+          <span class="title"><span lang="fr">[Titre du projet 2]</span><span lang="en">[Project 2 title]</span></span>
+          <span class="where mono">[Audencia · projet d'école]</span>
+          <span class="plus" aria-hidden="true">+</span>
+        </summary>
+        <div class="body">
+          <div class="visual">[visuel]</div>
+          <dl>
+            <dt class="mono"><span lang="fr">Objectif</span><span lang="en">Goal</span></dt>
+            <dd><span lang="fr">[Le besoin ou le problème de départ.]</span><span lang="en">[The need or problem.]</span></dd>
+            <dt class="mono"><span lang="fr">Mon rôle</span><span lang="en">My role</span></dt>
+            <dd><span lang="fr">[Ce que j'ai fait moi-même, avec qui.]</span><span lang="en">[What I did myself, with whom.]</span></dd>
+            <dt class="mono"><span lang="fr">Résultat</span><span lang="en">Outcome</span></dt>
+            <dd><span lang="fr">[Un chiffre ou un retour concret.]</span><span lang="en">[A figure or concrete feedback.]</span></dd>
+          </dl>
+        </div>
+      </details>
+
+      <details class="row" style="--c:var(--pistachio)">
+        <summary>
+          <span class="num mono">03</span>
+          <span class="title"><span lang="fr">[Titre du projet 3]</span><span lang="en">[Project 3 title]</span></span>
+          <span class="where mono">[Projet personnel]</span>
+          <span class="plus" aria-hidden="true">+</span>
+        </summary>
+        <div class="body">
+          <div class="visual">[visuel]</div>
+          <dl>
+            <dt class="mono"><span lang="fr">Objectif</span><span lang="en">Goal</span></dt>
+            <dd><span lang="fr">[Le besoin ou le problème de départ.]</span><span lang="en">[The need or problem.]</span></dd>
+            <dt class="mono"><span lang="fr">Mon rôle</span><span lang="en">My role</span></dt>
+            <dd><span lang="fr">[Ce que j'ai fait moi-même, avec qui.]</span><span lang="en">[What I did myself, with whom.]</span></dd>
+            <dt class="mono"><span lang="fr">Résultat</span><span lang="en">Outcome</span></dt>
+            <dd><span lang="fr">[Un chiffre ou un retour concret.]</span><span lang="en">[A figure or concrete feedback.]</span></dd>
+          </dl>
+        </div>
+      </details>
+    </section>
+
+    <!-- À PROPOS : portrait façon interview -->
+    <section id="apropos" class="interview">
+      <div class="portrait">
+        <div class="photo"><span lang="fr">[ta photo]</span><span lang="en">[your photo]</span></div>
+        <span class="sticker">Hello!</span>
+      </div>
+      <div>
+        <h2><span lang="fr">L'interview</span><span lang="en">The interview</span></h2>
+        <p class="q"><span lang="fr">— Qui es-tu ?</span><span lang="en">— Who are you?</span></p>
+        <p>
+          <span lang="fr">Je termine le Grade de Master « Responsable stratégie communication et média » à Audencia, en alternance à La Poste. [2 ou 3 phrases sur ce qui te motive dans la communication.]</span>
+          <span lang="en">I am completing Audencia's Master-level programme in Communication and Media Strategy, as an apprentice at La Poste, the French postal group. [2 or 3 sentences on what drives you.]</span>
+        </p>
+        <p class="q"><span lang="fr">— Et en dehors du travail ?</span><span lang="en">— And outside work?</span></p>
+        <p><span lang="fr">[Ce qui te passionne : voile, médias, engagement public…]</span><span lang="en">[What you love: sailing, media, public service…]</span></p>
+        <p class="q"><span lang="fr">— Ta boîte à outils ?</span><span lang="en">— Your toolbox?</span></p>
+        <ul class="tools">
+          <li><span lang="fr">[Compétence 1]</span><span lang="en">[Skill 1]</span></li>
           <li><span lang="fr">[Compétence 2]</span><span lang="en">[Skill 2]</span></li>
           <li><span lang="fr">[Compétence 3]</span><span lang="en">[Skill 3]</span></li>
-          <li><span lang="fr">[Outil, ex. Canva, suite Adobe…]</span><span lang="en">[Tool, e.g. Canva, Adobe suite…]</span></li>
-          <li><span lang="fr">Français (langue maternelle), anglais</span><span lang="en">French (native), English</span></li>
+          <li><span lang="fr">[Outil]</span><span lang="en">[Tool]</span></li>
+          <li><span lang="fr">Français · anglais</span><span lang="en">French · English</span></li>
         </ul>
       </div>
     </section>
 
-    <!-- PROJETS -->
-    <section id="projets">
-      <h2 class="reveal"><span lang="fr">Projets</span><span lang="en">Selected work</span></h2>
-      <div class="cards">
-        <!-- Copie ce bloc <article> pour ajouter un projet -->
-        <article class="card reveal">
-          <div class="visual"><span>[visuel]</span></div>
-          <p class="tag">[La Poste · Campagne interne]</p>
-          <h3><span lang="fr">[Titre du projet 1]</span><span lang="en">[Project 1 title]</span></h3>
-          <p>
-            <span lang="fr"><strong>Objectif :</strong> [le besoin ou le problème de départ.]<br><strong>Mon rôle :</strong> [ce que j'ai fait moi-même, avec qui.]<br><strong>Résultat :</strong> [un chiffre ou un retour concret.]</span>
-            <span lang="en"><strong>Goal:</strong> [the need or problem.]<br><strong>My role:</strong> [what I did myself, with whom.]<br><strong>Outcome:</strong> [a figure or concrete feedback.]</span>
-          </p>
-        </article>
-        <article class="card reveal">
-          <div class="visual"><span>[visuel]</span></div>
-          <p class="tag">[Audencia · Projet d'école]</p>
-          <h3><span lang="fr">[Titre du projet 2]</span><span lang="en">[Project 2 title]</span></h3>
-          <p>
-            <span lang="fr"><strong>Objectif :</strong> [le besoin ou le problème de départ.]<br><strong>Mon rôle :</strong> [ce que j'ai fait moi-même, avec qui.]<br><strong>Résultat :</strong> [un chiffre ou un retour concret.]</span>
-            <span lang="en"><strong>Goal:</strong> [the need or problem.]<br><strong>My role:</strong> [what I did myself, with whom.]<br><strong>Outcome:</strong> [a figure or concrete feedback.]</span>
-          </p>
-        </article>
-        <article class="card reveal">
-          <div class="visual"><span>[visuel]</span></div>
-          <p class="tag">[Projet personnel]</p>
-          <h3><span lang="fr">[Titre du projet 3]</span><span lang="en">[Project 3 title]</span></h3>
-          <p>
-            <span lang="fr"><strong>Objectif :</strong> [le besoin ou le problème de départ.]<br><strong>Mon rôle :</strong> [ce que j'ai fait moi-même, avec qui.]<br><strong>Résultat :</strong> [un chiffre ou un retour concret.]</span>
-            <span lang="en"><strong>Goal:</strong> [the need or problem.]<br><strong>My role:</strong> [what I did myself, with whom.]<br><strong>Outcome:</strong> [a figure or concrete feedback.]</span>
-          </p>
-        </article>
-      </div>
-    </section>
-
-    <!-- PARCOURS -->
-    <section id="parcours">
-      <h2 class="reveal"><span lang="fr">Parcours</span><span lang="en">Experience &amp; education</span></h2>
-      <ol class="timeline">
-        <li class="reveal">
-          <p class="when">[20XX] – 2027</p>
-          <h3><span lang="fr">Alternante en communication · La Poste</span><span lang="en">Communications apprentice · La Poste</span></h3>
-          <p><span lang="fr">[Intitulé exact du poste et 2 missions principales.]</span><span lang="en">[Exact job title and 2 main responsibilities.]</span></p>
+    <!-- PARCOURS : comme un ours de magazine -->
+    <section class="ours">
+      <h2><span lang="fr">Parcours</span><span lang="en">Track record</span></h2>
+      <ul>
+        <li>
+          <span class="what"><span lang="fr">Alternante en communication, La Poste</span><span lang="en">Communications apprentice, La Poste</span></span>
+          <span class="dots"></span>
+          <span class="when mono">[20XX]–2027</span>
         </li>
-        <li class="reveal">
-          <p class="when">[20XX] – 2027</p>
-          <h3><span lang="fr">Grade de Master, Responsable stratégie communication et média · Audencia</span><span lang="en">Master-level degree, Communication and Media Strategy · Audencia Business School</span></h3>
-          <p><span lang="fr">Formation en apprentissage, Nantes.</span><span lang="en">Work-study programme, Nantes, France.</span></p>
+        <li>
+          <span class="what"><span lang="fr">Grade de Master, stratégie communication &amp; média, Audencia</span><span lang="en">Master-level degree, Communication &amp; Media Strategy, Audencia</span></span>
+          <span class="dots"></span>
+          <span class="when mono">[20XX]–2027</span>
         </li>
-        <li class="reveal">
-          <p class="when">[Dates]</p>
-          <h3><span lang="fr">[Expérience ou diplôme précédent]</span><span lang="en">[Previous role or degree]</span></h3>
-          <p><span lang="fr">[Une ligne de description.]</span><span lang="en">[One-line description.]</span></p>
+        <li>
+          <span class="what"><span lang="fr">[Expérience ou diplôme précédent]</span><span lang="en">[Previous role or degree]</span></span>
+          <span class="dots"></span>
+          <span class="when mono">[Dates]</span>
         </li>
-      </ol>
+      </ul>
     </section>
 
     <!-- CONTACT -->
     <section id="contact" class="contact">
-      <h2 class="reveal"><span lang="fr">Travaillons ensemble</span><span lang="en">Let's work together</span></h2>
-      <p>
-        <span lang="fr">Je cherche un poste de chargée de communication à partir d'octobre 2027. Écrivez-moi !</span>
-        <span lang="en">I am looking for a communications role starting October 2027. Get in touch!</span>
-      </p>
-      <div class="cta">
-        <a class="btn" href="mailto:[ton-adresse-pro@exemple.com]">[ton-adresse-pro@exemple.com]</a>
-        <a class="btn ghost" href="https://www.linkedin.com/in/[ton-profil]">LinkedIn</a>
+      <div class="ticker" aria-hidden="true">
+        <div class="t-track">
+          <span>Écris-moi</span><i>✶</i><span>Write to me</span><i>✶</i><span>Écris-moi</span><i>✶</i><span>Write to me</span><i>✶</i>
+          <span>Écris-moi</span><i>✶</i><span>Write to me</span><i>✶</i><span>Écris-moi</span><i>✶</i><span>Write to me</span><i>✶</i>
+        </div>
       </div>
+      <a class="mail" href="mailto:[ton-adresse-pro@exemple.com]">[ton-adresse-pro@exemple.com]</a>
+      <p class="links mono">
+        <a href="https://www.linkedin.com/in/[ton-profil]">LinkedIn ↗</a>
+        <a href="cv-louane-paquet.pdf">CV ↓</a>
+      </p>
     </section>
   </main>
 
-  <footer>
-    <p>© 2026 Louane Paquet</p>
+  <footer class="mono">
+    <span>© 2026 Louane Paquet</span>
+    <span><span lang="fr">Fait main, avec amour et pistache</span><span lang="en">Handmade, with love and pistachio</span></span>
   </footer>
 
   <script>
