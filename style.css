@@ -204,3 +204,5 @@ footer { text-align: center; padding: 0 0 28px; font-size: .8rem; font-weight: 5
 .flower { background: var(--blue); }
 .chips li:nth-child(odd) { background: var(--blue-soft); }
 .s-cover .tag svg, .tag.dark svg { background: var(--blue-deep); }
+.blue-full { background: var(--blue); }
+.blue-full .squiggle { color: var(--cream); }
