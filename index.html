@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=6">
+  <link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
   <!-- ============================================================
@@ -35,6 +35,7 @@
       <a href="#moi"><span lang="fr">Moi</span><span lang="en">Me</span></a>
       <a href="#projets"><span lang="fr">Projets</span><span lang="en">Work</span></a>
       <a href="#parcours"><span lang="fr">Parcours</span><span lang="en">Journey</span></a>
+      <a href="#formations"><span lang="fr">Formations</span><span lang="en">Education</span></a>
       <a href="#contact">Contact</a>
     </nav>
     <button class="lang" id="lang-toggle" aria-label="Switch language">EN</button>
@@ -140,6 +141,39 @@
     </section>
 
     <!-- ========== 6. DISPONIBILITÉ : le grand texte grossit ========== -->
+    <section class="edu" id="formations">
+      <h2 class="reveal"><span lang="fr">Formations.</span><span lang="en">Education.</span></h2>
+      <div class="edu-grid">
+        <article class="school reveal" style="--c: var(--pink)">
+          <p class="when">2025 – 2027 · Nantes</p>
+          <h3>Audencia SciencesCom</h3>
+          <p class="degree"><span lang="fr">Grade de Master « Responsable stratégie communication et média »</span><span lang="en">Master-level degree in Communication and Media Strategy</span></p>
+          <ul>
+            <li><span lang="fr">En alternance à La Poste</span><span lang="en">Work-study at La Poste</span></li>
+            <li><span lang="fr">Déléguée de promotion</span><span lang="en">Class representative</span></li>
+            <li><span lang="fr">[Cours ou projets marquants]</span><span lang="en">[Key courses or projects]</span></li>
+          </ul>
+        </article>
+        <article class="school reveal" style="--c: var(--blue)">
+          <p class="when">2022 – 2025 · Tours</p>
+          <h3><span lang="fr">Université de Tours</span><span lang="en">University of Tours</span></h3>
+          <p class="degree"><span lang="fr">BUT Information-Communication, parcours communication des organisations</span><span lang="en">Bachelor's in Information and Communication, organisational communication</span></p>
+          <ul>
+            <li><span lang="fr">Alternance à la Caf de la Vendée</span><span lang="en">Work-study at the Caf de la Vendée</span></li>
+            <li><span lang="fr">[Cours ou projets marquants]</span><span lang="en">[Key courses or projects]</span></li>
+          </ul>
+        </article>
+        <article class="school reveal" style="--c: var(--pistachio)">
+          <p class="when">[année]</p>
+          <h3><span lang="fr">[Baccalauréat]</span><span lang="en">[High school diploma]</span></h3>
+          <p class="degree"><span lang="fr">[Spécialités, lycée, ville]</span><span lang="en">[Subjects, school, city]</span></p>
+          <ul>
+            <li><span lang="fr">[Mention, option, séjour à l'étranger…]</span><span lang="en">[Honours, options, time abroad…]</span></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
     <section class="date" data-track>
       <div class="sticky">
         <p class="date-small"><span lang="fr">Disponible dès</span><span lang="en">Available from</span></p>
@@ -181,6 +215,6 @@
       btn.addEventListener('click', function () { set(root.lang === 'fr' ? 'en' : 'fr'); });
     })();
   </script>
-  <script src="anim.js?v=6"></script>
+  <script src="anim.js?v=7"></script>
 </body>
 </html>
