@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=9">
+  <link rel="stylesheet" href="style.css?v=10">
 </head>
 <body>
   <!-- ============================================================
@@ -141,10 +141,11 @@
     </section>
 
     <!-- ========== 6. DISPONIBILITÉ : le grand texte grossit ========== -->
-    <section class="edu" id="formations">
-      <h2 class="reveal"><span lang="fr">Formations.</span><span lang="en">Education.</span></h2>
+    <section class="edu" id="formations" data-track>
+      <div class="sticky edu-in">
+      <h2><span lang="fr">Formations.</span><span lang="en">Education.</span></h2>
       <div class="edu-grid">
-        <article class="school reveal" style="--c: var(--pink)">
+        <article class="school" style="--c: var(--pink)">
           <p class="when">2025 – 2027 · Nantes</p>
           <h3>Audencia SciencesCom</h3>
           <p class="degree"><span lang="fr">Grade de Master « Responsable stratégie communication et média »</span><span lang="en">Master-level degree in Communication and Media Strategy</span></p>
@@ -154,7 +155,7 @@
             <li><span lang="fr">[Cours ou projets marquants]</span><span lang="en">[Key courses or projects]</span></li>
           </ul>
         </article>
-        <article class="school reveal" style="--c: var(--blue)">
+        <article class="school" style="--c: var(--blue)">
           <p class="when">2022 – 2025 · Tours</p>
           <h3><span lang="fr">Université de Tours</span><span lang="en">University of Tours</span></h3>
           <p class="degree"><span lang="fr">BUT Information-Communication, parcours communication des organisations</span><span lang="en">Bachelor's in Information and Communication, organisational communication</span></p>
@@ -163,7 +164,7 @@
             <li><span lang="fr">[Cours ou projets marquants]</span><span lang="en">[Key courses or projects]</span></li>
           </ul>
         </article>
-        <article class="school reveal" style="--c: var(--pistachio)">
+        <article class="school" style="--c: var(--pistachio)">
           <p class="when">2019 – 2022</p>
           <h3><span lang="fr">Lycée Sainte Marie du Port</span><span lang="en">Sainte Marie du Port High School</span></h3>
           <p class="degree"><span lang="fr">Baccalauréat STMG (sciences et technologies du management et de la gestion)</span><span lang="en">French baccalaureate in management sciences and technologies (STMG)</span></p>
@@ -172,6 +173,7 @@
             <li><span lang="fr">Mention bien</span><span lang="en">With honours (mention bien)</span></li>
           </ul>
         </article>
+      </div>
       </div>
     </section>
 
@@ -208,6 +210,6 @@
       btn.addEventListener('click', function () { set(root.lang === 'fr' ? 'en' : 'fr'); });
     })();
   </script>
-  <script src="anim.js?v=9"></script>
+  <script src="anim.js?v=10"></script>
 </body>
 </html>
