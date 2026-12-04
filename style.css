@@ -205,3 +205,30 @@ footer { text-align: center; padding: 0 16px 28px; font: 500 1rem 'Sofia Sans Co
   .text > .deco { position: static; display: block; margin-bottom: .5rem; width: 48px; height: 48px; }
   .steps { grid-template-columns: 1fr; }
 }
+
+/* ============ UNE COULEUR PAR PAGE (ton sur ton) ============
+   --paper : couleur de fond de la page
+   --tone  : couleur des titres, du même ton mais plus soutenue */
+.c-lav     { --paper: #e8d6ff; --tone: #7444b0; }
+.c-sky     { --paper: #cdebff; --tone: #1489b8; }
+.c-mint    { --paper: #e3f8d4; --tone: #2f9468; }
+.c-peach   { --paper: #ffd3c2; --tone: #e0602b; }
+.c-lemon   { --paper: #fff4b0; --tone: #b08f00; }
+.c-apricot { --paper: #ffd4a3; --tone: #c8761c; }
+.c-pink    { --paper: #ffdfeb; --tone: #d4407a; }
+
+.slide { background: var(--paper, var(--cream)); }
+.slide .meta, .slide h2, .slide .script, .slide dt, .slide .steps h3, .slide .links a { color: var(--tone); }
+.cover h1 .serif { color: var(--tone); }
+.cover h1 .bar { background: #fff; color: var(--tone); border-color: var(--tone); }
+.cover h1 .bar::before, .cover h1 .bar::after { background: var(--tone); }
+.badge { border-color: var(--tone); color: var(--tone); }
+.stk figcaption { background: #fff; color: var(--tone); }
+.frame { border-color: #fff; border-width: 6px; }
+.tags li, .pill, .links li { background: #fff; color: var(--tone); }
+.steps li { background: rgba(255, 255, 255, .65); }
+.steps svg { color: var(--tone); }
+.text > .deco, .collage .pop { color: var(--tone) !important; }
+.nav { border-color: #7444b0; }
+.nav a, .nav-logo { color: #7444b0; }
+.lang { background: #7444b0; }
